@@ -10,10 +10,10 @@ The back-end server for the After School Activities booking app, built with Node
 4 - Connected to MongoDB Atlas
 5 - Added GET /lessons route returning lesson data from MongoDB
 6 - Added POST /orders route for placing an order
-7 - Added PUT /lessons/:id route for updating lesson availability
+7 - Added PUT /lessons/:ID Updates any lesson fields provided in the request body such as price or available slots
 
-### Still To Do
+### Progress Concluded
 
-8 ## Deployed
+8 - Render Deployment : 
 
-8 - Deployed to render.com: https://M00946476-backend-server.onrender.com
+https://M00946476-backend-server.onrender.com/lessons
