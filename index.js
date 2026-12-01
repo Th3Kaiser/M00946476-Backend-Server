@@ -51,9 +51,11 @@ app.put('/lessons/:id', async (req, res) => {
 
     const result = await db.collection('lessons').updateOne(
         { LessonID: lessonId },
-        { $set: { availableSlots: req.body.availableSlots } }
+        { $set: req.body }
     );
 
+
+    
     if (result.matchedCount === 0) {
         res.status(404).json({ error: 'Lesson not found' });
         return;
